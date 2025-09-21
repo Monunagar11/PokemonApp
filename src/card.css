@@ -1,0 +1,30 @@
+.container{
+    display: inline-block;
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid hsl(0, 5%, 47%);
+    border-radius: 5px;
+    height: 350px;
+    width: 350px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    background-color: rgb(217, 213, 221);
+    color: black;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    line-height: normal;
+    
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    margin-top: 5px;
+    border: 1px solid rgb(146, 144, 144);
+    border-radius: 5px;
+}
